@@ -54,8 +54,7 @@ BRQSRF/
 ├── ROADMAP.md
 ├── PRE_RELEASE_CHECKLIST.md
 ├── scripts/
-│   ├── generate-manifest.ps1
-│   └── rewrite-history-private-email.ps1
+│   └── generate-manifest.ps1
 ├── docs/
 │   ├── 01-framework-overview.md
 │   ├── 02-project-lifecycle.md
@@ -139,6 +138,10 @@ Version-specific corrections in v0.1.1 include:
 - Low-biomass contamination guidance, single-cell review, MS-metabolomics guidance, and multi-omics review are integrated into the canonical registry and relevant modules.
 
 The registry is a curated starting set, not an exhaustive systematic review. Verify current versions and applicability before use.
+
+## Integrity manifest
+
+`MANIFEST.sha256` is intended to provide a SHA-256 inventory of the files in a specific repository snapshot. It must be generated from the exact release candidate, committed at the repository root, and verified against that same snapshot. Its presence alone does not establish authenticity or replace review of Git history.
 
 ## Citation
 
