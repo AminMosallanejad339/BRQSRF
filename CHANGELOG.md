@@ -12,6 +12,7 @@ All notable changes to BRQSRF are documented here.
 - Added a prospective pilot implementation protocol and project evaluation template.
 - Updated README, citation metadata, governance, roadmap, and release checklist for public pilot use.
 - Removed duplicate supplementary registry and evidence-update files after integration.
+- Added a PowerShell SHA-256 manifest generator and removed the stale pre-release checksum manifest.
 - Retained explicit statements that BRQSRF is proposed, not consensus-approved, and not empirically validated.
 
 ## 0.1.0 — 2026-12-13
