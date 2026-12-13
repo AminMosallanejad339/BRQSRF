@@ -54,7 +54,8 @@ BRQSRF/
 ├── ROADMAP.md
 ├── PRE_RELEASE_CHECKLIST.md
 ├── scripts/
-│   └── generate-manifest.ps1
+│   ├── generate-manifest.ps1
+│   └── rewrite-history-private-email.ps1
 ├── docs/
 │   ├── 01-framework-overview.md
 │   ├── 02-project-lifecycle.md
