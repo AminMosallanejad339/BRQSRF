@@ -15,12 +15,13 @@ function Get-RelativePath {
     return $FullName.Substring($Root.Length).TrimStart("\", "/").Replace("\", "/")
 }
 
-$Files = Get-ChildItem -LiteralPath $Root -File -Recurse |
+$Files = Get-ChildItem -LiteralPath $Root -File -Recurse -Force |
     Where-Object {
         $Relative = Get-RelativePath $_.FullName
         $Parts = $Relative.Split("/")
         ($Parts | Where-Object { $ExcludedDirectories -contains $_ }).Count -eq 0 -and
-        ($ExcludedFiles -notcontains $Relative)
+        ($ExcludedFiles -notcontains $Relative) -and
+        -not ($_.Attributes -band [IO.FileAttributes]::ReparsePoint)
     } |
     Sort-Object { Get-RelativePath $_.FullName }
 
