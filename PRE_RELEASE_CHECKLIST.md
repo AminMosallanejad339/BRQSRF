@@ -17,15 +17,15 @@ This checklist distinguishes repository-content checks from actions that require
 ## Owner verification before changing repository visibility
 
 - [ ] Review the complete Git history for personal email addresses, credentials, access tokens, confidential data, or other information not intended for public release.
-- [ ] If personal commit metadata must be cleaned, run `scripts/rewrite-history-private-email.ps1` locally; verify the backup, old/new address, and local scan before entering `PUSH`.
-- [ ] Confirm the current author email shown in Git commits is suitable for public display or configure GitHub's private noreply address for future commits.
+- [ ] If personal commit metadata is to be replaced, perform a full local mirror backup and a carefully reviewed history rewrite with a trusted Git history-rewriting tool. Verify all refs locally before any force-push. Do not rely on deleting a script or adding a new commit to remove old metadata.
+- [ ] Confirm the current and future author email is the GitHub private noreply address configured in GitHub Settings > Emails.
 - [ ] Review all third-party content, figures, tables, logos, and excerpts for permission, attribution, and license compatibility.
 - [ ] Confirm that all original material is authorized for release under CC BY 4.0.
 - [ ] Confirm no confidential data, personal data, credentials, or temporary files are present in the complete repository and its history.
-- [ ] Run `scripts/generate-manifest.ps1` from the repository root to regenerate `MANIFEST.sha256` for this exact release candidate.
+- [ ] Generate `MANIFEST.sha256` for the exact release candidate using the repository's manifest generator or the validated project manager, commit it to the root of `main`, and verify that the remote file inventory and every checksum match. A local-only manifest does not satisfy this item.
 - [ ] Run a local Markdown/link check and validate CITATION.cff (for example, with cffconvert).
-- [ ] Review the proposed changes and merge the release pull request.
-- [ ] Change repository visibility from Private to Public in GitHub settings.
+- [ ] Review and merge the release-preparation pull request.
+- [ ] Re-fetch the repository metadata and confirm its visibility is still Private until the owner deliberately changes it to Public.
 
 ## Before a DOI-bearing release
 
