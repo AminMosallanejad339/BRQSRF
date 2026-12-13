@@ -17,6 +17,7 @@ This checklist distinguishes repository-content checks from actions that require
 ## Owner verification before changing repository visibility
 
 - [ ] Review the complete Git history for personal email addresses, credentials, access tokens, confidential data, or other information not intended for public release.
+- [ ] If personal commit metadata must be cleaned, run `scripts/rewrite-history-private-email.ps1` locally; verify the backup, old/new address, and local scan before entering `PUSH`.
 - [ ] Confirm the current author email shown in Git commits is suitable for public display or configure GitHub's private noreply address for future commits.
 - [ ] Review all third-party content, figures, tables, logos, and excerpts for permission, attribution, and license compatibility.
 - [ ] Confirm that all original material is authorized for release under CC BY 4.0.
