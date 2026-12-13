@@ -53,8 +53,10 @@ BRQSRF/
 ├── GOVERNANCE.md
 ├── ROADMAP.md
 ├── PRE_RELEASE_CHECKLIST.md
+├── PUBLIC_RELEASE_GATE.md
 ├── scripts/
 │   ├── generate-manifest.ps1
+│   ├── verify-manifest.ps1
 │   └── rewrite-history-private-email.ps1
 ├── docs/
 │   ├── 01-framework-overview.md
@@ -139,6 +141,10 @@ Version-specific corrections in v0.1.1 include:
 - Low-biomass contamination guidance, single-cell review, MS-metabolomics guidance, and multi-omics review are integrated into the canonical registry and relevant modules.
 
 The registry is a curated starting set, not an exhaustive systematic review. Verify current versions and applicability before use.
+
+## Public release gate
+
+Before changing repository visibility, follow [PUBLIC_RELEASE_GATE.md](PUBLIC_RELEASE_GATE.md) and complete every required verification. The presence of scripts or checklists does not mean the checks have passed.
 
 ## Citation
 
