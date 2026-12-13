@@ -21,6 +21,7 @@ This checklist distinguishes repository-content checks from actions that require
 - [ ] Review all third-party content, figures, tables, logos, and excerpts for permission, attribution, and license compatibility.
 - [ ] Confirm that all original material is authorized for release under CC BY 4.0.
 - [ ] Confirm no confidential data, personal data, credentials, or temporary files are present in the complete repository and its history.
+- [ ] Run `scripts/generate-manifest.ps1` from the repository root to regenerate `MANIFEST.sha256` for this exact release candidate.
 - [ ] Run a local Markdown/link check and validate CITATION.cff (for example, with cffconvert).
 - [ ] Review the proposed changes and merge the release pull request.
 - [ ] Change repository visibility from Private to Public in GitHub settings.
