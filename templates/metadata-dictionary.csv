@@ -1,0 +1,2 @@
+field_name,definition,data_type,allowed_values_or_vocabulary,unit,requiredness,source_or_standard,sensitivity_level,missing_value_convention,notes
+sample_id,Unique identifier assigned to each sample,string,Project-defined unique ID,not applicable,required,Project data dictionary,confidentiality-dependent,not applicable,Synthetic example; do not use as a real participant identifier

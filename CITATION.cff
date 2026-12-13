@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite the exact version you used. A DOI will be added after a versioned Zenodo archive is created."
+title: "Bioinformatics Research Quality, Standardization and Reproducibility Framework (BRQSRF)"
+type: software
+authors:
+  - family-names: "Mosallanejad"
+    given-names: "Amin"
+version: "0.1.0"
+date-released: "2026-12-13"
+license: "CC-BY-4.0"
+abstract: "A proposed modular, evidence-aware framework for planning, conducting, documenting, and reporting bioinformatics research. Public development draft; not consensus-approved or empirically validated."

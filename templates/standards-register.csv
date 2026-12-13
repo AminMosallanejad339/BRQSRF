@@ -1,0 +1,2 @@
+source_id,title,issuing_body,version_or_date,doi_or_url,source_class,formal_status,applicability_scope,project_control_ids,date_checked,overlap_or_conflict,implementation_status,evidence_link,reviewer
+EXAMPLE-001,Illustrative resource,Example issuing body,Example version,https://example.org/resource,S6,Framework illustration,Illustrative only,Example scope,EX-01,No actual conflict assessed,Not assessed,,Example reviewer

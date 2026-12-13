@@ -1,0 +1,2 @@
+decision_id,date,project_stage,decision_timing,question_or_issue,options_considered,selected_option,rationale,source_class,source_reference,sensitivity_analysis,impact_on_results,owner,evidence_link,status
+EXAMPLE-001,2026-12-13,study-design,prospective,How should repeated measurements be represented?,Treat measurements as independent|Model participant-level pairing,Model participant-level pairing,Repeated observations are linked within participant,S6,BRQSRF illustrative example,Planned sensitivity analysis,Not yet assessed,Example owner,,illustrative-example

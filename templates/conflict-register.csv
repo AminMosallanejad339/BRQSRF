@@ -1,0 +1,2 @@
+conflict_id,date,requirement_1,source_class_1,requirement_2,source_class_2,conflict_type,can_both_be_met,decision,rationale,consequence,authority_consulted,owner,evidence_link,status
+EXAMPLE-001,2026-12-13,Illustrative repository metadata requirement,S2,Illustrative journal reporting requirement,S3,formatting,yes,Record both requirements and document the resolution,The two requirements can be met by providing both metadata fields and a reporting statement,No authority consulted,Example owner,,illustrative-example,illustrative-example

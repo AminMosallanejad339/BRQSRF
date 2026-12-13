@@ -1,0 +1,33 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and temporary files
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+*.orig
+
+# Python caches and environments (if scripts are added later)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# R / analysis outputs (keep source files and documented outputs intentionally)
+.Rhistory
+.RData
+.Rproj.user/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Common local data/output directories
+data/
+results/
+outputs/
