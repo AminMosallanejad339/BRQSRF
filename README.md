@@ -2,9 +2,11 @@
 
 **A modular, evidence-aware framework for planning, conducting, documenting, and reporting bioinformatics research.**
 
-![Status: public pilot-ready development draft](https://img.shields.io/badge/status-pilot--ready%20development%20draft-orange)
-![Version: 0.1.1](https://img.shields.io/badge/version-0.1.1-blue)
-![Documentation license: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-lightgrey)
+<p align="center">   <img src="assets/BRQSRF-overview-poster.png" alt="BRQSRF overview poster illustrating the framework's purpose, seven operational dimensions, cross-cutting mechanisms, and S1–S6 evidence classification" width="100%" /> </p>
+
+<p align="center">   <em>An overview of the BRQSRF methodological framework.</em> </p>
+
+
 
 > **Status notice.** BRQSRF is a proposed methodological framework in public development. It is not an accredited, consensus-approved, or empirically validated standard. It has not undergone formal Delphi consensus, independent external evaluation, or prospective multi-project validation. Version 0.1.1 is intended to support structured pilot use and community review. Use expert judgement and the primary requirements applicable to each project.
 
@@ -43,7 +45,7 @@ For an initial real-world pilot, read the [Pilot implementation protocol](docs/1
 
 ## Repository architecture
 
-```text
+```
 BRQSRF/
 ├── README.md
 ├── CITATION.cff
@@ -54,6 +56,8 @@ BRQSRF/
 ├── ROADMAP.md
 ├── PRE_RELEASE_CHECKLIST.md
 ├── PUBLIC_RELEASE_GATE.md
+├── assets/
+│   └── BRQSRF-overview-poster.png
 ├── scripts/
 │   ├── generate-manifest.ps1
 │   ├── verify-manifest.ps1
@@ -104,14 +108,14 @@ BRQSRF/
 
 BRQSRF distinguishes the source of a requirement from its scope and applicability:
 
-| Code | Source class | Meaning |
-|---|---|---|
-| S1 | Legal, ethical, contractual | Applicable law, ethics approval, consent, data-use agreement, contract |
-| S2 | Repository/database | Requirements of a named repository or database |
-| S3 | Journal/publisher | Requirements of the named target journal or publisher |
-| S4 | Published domain standard/specification | State exact formal or proposed status; these are not interchangeable |
-| S5 | Evidence-supported recommendation | A specific recommendation supported by an identifiable, relevant source |
-| S6 | Framework proposal | A BRQSRF-proposed control, not an external requirement or established consensus |
+| Code | Source class                            | Meaning                                                      |
+| ---- | --------------------------------------- | ------------------------------------------------------------ |
+| S1   | Legal, ethical, contractual             | Applicable law, ethics approval, consent, data-use agreement, contract |
+| S2   | Repository/database                     | Requirements of a named repository or database               |
+| S3   | Journal/publisher                       | Requirements of the named target journal or publisher        |
+| S4   | Published domain standard/specification | State exact formal or proposed status; these are not interchangeable |
+| S5   | Evidence-supported recommendation       | A specific recommendation supported by an identifiable, relevant source |
+| S6   | Framework proposal                      | A BRQSRF-proposed control, not an external requirement or established consensus |
 
 A recommendation without a specific supporting source remains S6. Applicability must be assessed separately for each project.
 
@@ -135,6 +139,7 @@ A recommendation without a specific supporting source remains S6. Applicability 
 The canonical source of truth is [references/source-registry.csv](references/source-registry.csv), supported by the [annotated bibliography](references/annotated-bibliography.md). The reference-version maintenance policy is in [docs/12-reference-version-maintenance.md](docs/12-reference-version-maintenance.md).
 
 Version-specific corrections in v0.1.1 include:
+
 - GA4GH VRS stable release recorded as **2.1.0**; ballot/pre-release builds are not labelled stable.
 - RO-Crate 1.3 recorded as the current long-term release, while 1.1 is retained as a historical version.
 - STREAMS scope and its status as a reflective reporting framework are stated explicitly.
