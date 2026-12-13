@@ -24,3 +24,7 @@ Report cell and donor counts at each stage, filtering, batch handling, annotatio
 
 ## Core source
 Luecken & Theis (2019), *Current best practices in single-cell RNA-seq analysis*, DOI: https://doi.org/10.15252/msb.20188746. Check for newer method-specific literature and current platform guidance.
+
+## Additional methodological reference (v0.1.1)
+
+Heumos et al. (2023), *Best practices for single-cell analysis across modalities*, Nature Reviews Genetics 24:550–572, DOI: https://doi.org/10.1038/s41576-023-00586-w, provides a broader methodological review across single-cell modalities. Treat it as a peer-reviewed review and expert recommendation, not a formal universal standard or fixed pipeline. Choose methods according to assay, tissue, design and research question. The Luecken & Theis (2019) tutorial remains a foundational scRNA-seq reference; neither source should be described as the latest complete state of the field. See REF-014.
