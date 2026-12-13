@@ -24,3 +24,7 @@ Describe whether integration is feature-level, sample-level, latent-variable, ne
 
 ## Reporting
 Report the sample overlap, layer-specific QC, feature mapping, integration method, parameterization, sensitivity, and validation. Do not imply that a shared association establishes a causal molecular mechanism.
+
+## Additional methodological reference (v0.1.1)
+
+Baião et al. (2025), *A technical review of multi-omics data integration methods: from classical statistical to deep generative approaches*, Briefings in Bioinformatics 26(4):bbaf355, DOI: https://doi.org/10.1093/bib/bbaf355, surveys statistical and machine-learning integration methods. It is a methodological review, not a formal standard, universal benchmark, or recommendation to use deep learning in every project. Method selection must follow the biological question, data structure, missingness, sample overlap, assumptions and validation evidence. See REF-017.

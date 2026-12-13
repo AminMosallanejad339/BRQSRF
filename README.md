@@ -1,57 +1,47 @@
 # Bioinformatics Research Quality, Standardization and Reproducibility Framework (BRQSRF)
 
-**A modular, evidence-aware reference for planning, conducting, documenting, and reporting bioinformatics research.**
+**A modular, evidence-aware framework for planning, conducting, documenting, and reporting bioinformatics research.**
 
-[![Status: public development draft](https://img.shields.io/badge/status-public%20development%20draft-orange)]()
-[![Version](https://img.shields.io/badge/version-0.1.0-blue)]()
-[![License: CC BY 4.0](https://img.shields.io/badge/Docs-CC%20BY%204.0-lightgrey)]()
+![Status: public pilot-ready development draft](https://img.shields.io/badge/status-pilot--ready%20development%20draft-orange)
+![Version: 0.1.1](https://img.shields.io/badge/version-0.1.1-blue)
+![Documentation license: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-lightgrey)
 
-> **Status notice.** This repository is a proposed methodological framework in public development. It is not an accredited, consensus-approved, or empirically validated standard. It has not yet undergone formal Delphi consensus, multi-project validation, or independent external evaluation. Use expert judgement and the applicable primary requirements for every project.
+> **Status notice.** BRQSRF is a proposed methodological framework in public development. It is not an accredited, consensus-approved, or empirically validated standard. It has not undergone formal Delphi consensus, independent external evaluation, or prospective multi-project validation. Version 0.1.1 is intended to support structured pilot use and community review. Use expert judgement and the primary requirements applicable to each project.
 
-## 1. What BRQSRF is for
+## What BRQSRF is
 
-BRQSRF is intended to be a **reusable master reference** from which a researcher can derive a project-specific methodological blueprint. It is not a universal pipeline and does not prescribe one tool, threshold, statistical model, or workflow for every biological question.
+BRQSRF is a reusable master reference from which researchers can derive a project-specific methodological blueprint. It is not a universal pipeline and does not prescribe one tool, threshold, statistical model, or workflow for every biological question.
 
-For each new project, use this repository to:
+Its seven operational dimensions are:
 
-1. define the research question, estimand, hypothesis, and intended inference;
-2. characterize the study design, experimental unit, sampling structure, and data provenance;
-3. identify applicable legal, ethical, repository, journal, domain-standard, and evidence-based requirements;
-4. select and justify suitable computational and statistical methods;
-5. plan quality control, validation, sensitivity analyses, and interpretation;
-6. make the workflow traceable and computationally reproducible;
-7. prepare transparent Methods, Results, limitations, and data/code availability statements.
+- **D** — Research Design
+- **M** — Data and Metadata
+- **P** — Processing and Computational Analysis
+- **A** — Statistical Analysis
+- **R** — Reproducibility and Provenance
+- **F** — FAIR and Data Sharing
+- **G** — Reporting and Documentation
+
+Cross-cutting mechanisms include traceability, conflict management, and quality assurance.
 
 The central traceability chain is:
 
 **Research question → Requirement/source → Decision → Implementation → Evidence → Interpretation → Report**
 
-## 2. What is included
+## Start here
 
-| Area | Repository content |
-|---|---|
-| Core framework | Seven operational dimensions, cross-cutting mechanisms, lifecycle workflow |
-| Evidence governance | S1–S6 source classes, applicability scope, compliance status |
-| Study methodology | Question, design, sampling, units, confounding, power/precision |
-| Data lifecycle | Acquisition, metadata, QC, preprocessing, provenance, access |
-| Analysis | Computational methods, statistical inference, multiplicity, uncertainty |
-| Reproducibility | Workflow, environments, versioning, provenance, archival |
-| Modality modules | Bulk RNA-seq, single-cell, genomics, epigenomics, metagenomics, proteomics/metabolomics, multi-omics, predictive modelling, structural/systems biology |
-| Reporting | Methods template, reporting map, limitations, final review |
-| Reusable assets | Project blueprint, decision log, conflict register, standards register, QC plan, analysis plan, reporting checklist |
+1. Read [Framework overview](docs/01-framework-overview.md).
+2. Follow the [project lifecycle](docs/02-project-lifecycle.md).
+3. Complete [project intake](templates/project-intake.md).
+4. Build a [project blueprint](templates/project-blueprint.md).
+5. Select relevant [modality modules](modules/).
+6. Populate the [project templates](templates/).
+7. Record prospective and post hoc decisions separately.
+8. Use the reporting and final-review templates before publication.
 
-## 3. Start here
+For an initial real-world pilot, read the [Pilot implementation protocol](docs/13-pilot-implementation-protocol.md) and use the [Pilot evaluation template](templates/pilot-evaluation.md).
 
-1. Read [`docs/01-framework-overview.md`](docs/01-framework-overview.md).
-2. Follow [`docs/02-project-lifecycle.md`](docs/02-project-lifecycle.md).
-3. Complete [`templates/project-intake.md`](templates/project-intake.md).
-4. Build a project-specific blueprint using [`templates/project-blueprint.md`](templates/project-blueprint.md).
-5. Select the relevant modality modules in [`modules/`](modules/).
-6. Populate the registers in [`templates/`](templates/).
-7. Before analysis, freeze the analysis plan and record which decisions are prospective versus post hoc.
-8. At reporting, use [`templates/methods-template.md`](templates/methods-template.md) and [`templates/final-review.md`](templates/final-review.md).
-
-## 4. Repository architecture
+## Repository architecture
 
 ```text
 BRQSRF/
@@ -62,6 +52,9 @@ BRQSRF/
 ├── CONTRIBUTING.md
 ├── GOVERNANCE.md
 ├── ROADMAP.md
+├── PRE_RELEASE_CHECKLIST.md
+├── scripts/
+│   └── generate-manifest.ps1
 ├── docs/
 │   ├── 01-framework-overview.md
 │   ├── 02-project-lifecycle.md
@@ -73,7 +66,9 @@ BRQSRF/
 │   ├── 08-reporting-and-publication.md
 │   ├── 09-ethics-governance-and-fair.md
 │   ├── 10-limitations-and-evaluation.md
-│   └── 11-core-control-matrix.md
+│   ├── 11-core-control-matrix.md
+│   ├── 12-reference-version-maintenance.md
+│   └── 13-pilot-implementation-protocol.md
 ├── modules/
 │   ├── bulk-rna-seq.md
 │   ├── single-cell-rna-seq.md
@@ -95,95 +90,82 @@ BRQSRF/
 │   ├── qc-plan.md
 │   ├── statistical-analysis-plan.md
 │   ├── methods-template.md
-│   └── final-review.md
+│   ├── final-review.md
+│   └── pilot-evaluation.md
 └── references/
     ├── annotated-bibliography.md
     └── source-registry.csv
 ```
 
-## 5. Evidence and requirement classes
+## Evidence classes
 
-BRQSRF distinguishes the **source of a requirement** from its **scope and applicability**:
+BRQSRF distinguishes the source of a requirement from its scope and applicability:
 
 | Code | Source class | Meaning |
 |---|---|---|
 | S1 | Legal, ethical, contractual | Applicable law, ethics approval, consent, data-use agreement, contract |
 | S2 | Repository/database | Requirements of a named repository or database |
 | S3 | Journal/publisher | Requirements of the named target journal or publisher |
-| S4 | Published domain standard/specification | A domain-specific standard or specification; its formal status must be stated accurately |
-| S5 | Evidence-supported recommendation | A specific recommendation supported by an identifiable and relevant source |
-| S6 | Framework proposal | A BRQSRF-proposed control; not an external requirement or established consensus |
+| S4 | Published domain standard/specification | State exact formal or proposed status; these are not interchangeable |
+| S5 | Evidence-supported recommendation | A specific recommendation supported by an identifiable, relevant source |
+| S6 | Framework proposal | A BRQSRF-proposed control, not an external requirement or established consensus |
 
-**S4 does not mean every cited document is formally accredited.** A proposal such as MINSEQE must be labelled as a proposal. A published community specification, a consortium guideline, a repository checklist, and a formal standard are not interchangeable.
+A recommendation without a specific supporting source remains S6. Applicability must be assessed separately for each project.
 
-A recommendation without a specific supporting source is S6, not S5. Applicability must be assessed separately for each project.
-
-## 6. Important methodological safeguards
+## Methodological safeguards
 
 - Define the biological/experimental unit before choosing the statistical model.
-- Do not treat technical replicates, repeated measures, cells, reads, or image fields as independent biological replicates unless the design and inferential target justify that treatment.
+- Do not treat technical replicates, repeated measures, cells, reads, or image fields as independent biological replicates unless the design and inferential target justify it.
 - Distinguish exploratory from confirmatory analyses.
 - Avoid selecting thresholds solely because they produce attractive results.
 - Record whether a decision was made before or after outcome inspection.
-- Avoid data leakage in predictive modelling; split data at the level that matches the intended generalization target.
-- Distinguish internal validation from genuinely external validation.
-- Report effect sizes and uncertainty, not only p-values or binary significance.
+- Avoid data leakage in predictive modelling; split data at the level matching the intended generalization target.
+- Distinguish internal from genuinely external validation.
+- Report effect sizes and uncertainty, not only p-values.
 - Treat QC thresholds as context-dependent unless an applicable source specifies otherwise.
 - Preserve raw inputs where lawful and feasible; record transformations and checksums.
 - FAIR does not mean unrestricted public release. Controlled access can be appropriate.
 - Checklist completion is not proof of scientific validity.
 
-## 7. Citation and release strategy
+## Reference maintenance
 
-This repository includes `CITATION.cff` so GitHub can display citation metadata. It intentionally contains **no DOI yet**. Do not cite a placeholder DOI.
+The canonical source of truth is [references/source-registry.csv](references/source-registry.csv), supported by the [annotated bibliography](references/annotated-bibliography.md). The reference-version maintenance policy is in [docs/12-reference-version-maintenance.md](docs/12-reference-version-maintenance.md).
 
-Recommended release process:
+Version-specific corrections in v0.1.1 include:
+- GA4GH VRS stable release recorded as **2.1.0**; ballot/pre-release builds are not labelled stable.
+- RO-Crate 1.3 recorded as the current long-term release, while 1.1 is retained as a historical version.
+- STREAMS scope and its status as a reflective reporting framework are stated explicitly.
+- Low-biomass contamination guidance, single-cell review, MS-metabolomics guidance, and multi-omics review are integrated into the canonical registry and relevant modules.
 
-1. Create a public GitHub repository and upload the contents of this archive.
-2. Review author name, license, references, and the repository URL.
-3. Enable the GitHub–Zenodo integration.
-4. Create a versioned GitHub Release only after the release contents are frozen.
-5. Confirm that Zenodo has archived that exact release and issued a version DOI.
-6. Add the DOI to `CITATION.cff` and the README in a subsequent repository commit; retain the Zenodo concept DOI for citing the project across versions.
-7. Cite the exact version used in each paper, not the moving `main` branch.
+The registry is a curated starting set, not an exhaustive systematic review. Verify current versions and applicability before use.
 
-GitHub documentation on Zenodo archiving: https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content  
-GitHub citation-file documentation: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files
+## Citation
 
-## 8. Suggested citation
+The repository includes [CITATION.cff](CITATION.cff). No DOI is claimed at this stage. Until a versioned archive is issued, cite the exact version and repository URL:
 
-Until a DOI is issued, cite the versioned repository URL and access date:
+> Mosallanejad, A. (2026). *Bioinformatics Research Quality, Standardization and Reproducibility Framework (BRQSRF)* (Version 0.1.1). https://github.com/AminMosallanejad339/BRQSRF
 
-> Mosallanejad, A. (2026). *Bioinformatics Research Quality, Standardization and Reproducibility Framework (BRQSRF)* (Version 0.1.0). Public GitHub repository (repository URL to be added after creation).
+A DOI should be added only after the exact version has been archived and Zenodo has issued it. Cite the exact version used, not the moving `main` branch.
 
-After Zenodo issues a DOI, replace the repository URL citation with the DOI for the exact release.
+## License, authorship, and reuse
 
-## 9. License, authorship, and reuse
+Original BRQSRF documentation and templates authored for this project are released by Amin Mosallanejad under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Copyright © 2026 Amin Mosallanejad. See [LICENSE](LICENSE) and the [canonical legal code](https://creativecommons.org/licenses/by/4.0/legalcode).
 
-The original BRQSRF documentation and templates authored for this project are released by the author under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Copyright notice: © 2026 Amin Mosallanejad. Reuse and adaptation are permitted under the license terms with appropriate attribution.
+The license applies only to original material for which the author holds the necessary rights. Third-party standards, specifications, checklists, logos, figures, datasets, and articles are not relicensed by this notice and remain subject to their own terms. Users must verify applicable permissions before reusing third-party material.
 
-This license applies only to original project material for which the author holds the necessary rights. Third-party standards, checklists, logos, figures, datasets, and articles are not relicensed by this notice and remain subject to their own licenses, terms, and attribution requirements. This repository links to third-party resources rather than intentionally reproducing protected content. See `LICENSE` for the license identifier and canonical legal code.
+## Limitations and open questions
 
-## 10. Known limitations and open questions
-
-- BRQSRF has not yet been prospectively evaluated in a real-world project through a documented pilot.
-- The modality modules are **planning scaffolds**. They are not complete, validated, step-by-step protocols and do not prescribe universal tools or thresholds.
-- The reusable templates are starting points; each project must adapt them to its design, data, governance, and reporting requirements.
+- BRQSRF has not yet been prospectively evaluated in a real-world project.
+- Modality modules are planning scaffolds, not complete validated protocols.
+- Templates are starting points and must be adapted to project context.
 - No formal Delphi process, independent external review, inter-reviewer agreement study, or multi-project validation has been completed.
-- The source registry is a curated starting set, not an exhaustive or continuously synchronized catalogue. Users must verify the current version, applicability, and status of external requirements before use.
 - The framework has not been assessed as a whole for usability, burden, or effectiveness across research groups.
+- The source registry is not continuously synchronized and may become outdated.
 
-**Open questions for community feedback**
-1. Which controls are unclear, redundant, or difficult to operationalize in real projects?
-2. Which modality-specific topics need dedicated modules or deeper treatment?
-3. What evidence should be required before a proposed S6 control can be promoted or revised?
-4. Which evaluation measures best capture usefulness, burden, and inter-reviewer consistency?
-5. How should the framework represent conflicts between requirements from different authorities without implying a universal hierarchy?
+Community feedback is welcome on unclear or redundant controls, missing modality coverage, evidence requirements for S6 controls, evaluation measures, and conflict management.
 
-A first pilot evaluation and independent review are planned future activities; their absence does not imply validation.
+## Contributing and governance
 
-## 11. Contributing and validation
+See [CONTRIBUTING.md](CONTRIBUTING.md), [GOVERNANCE.md](GOVERNANCE.md), and [ROADMAP.md](ROADMAP.md). Substantive changes should include a rationale, applicability statement, source evidence, and traceable changelog entry.
 
-The framework should evolve through documented issues, evidence review, domain-expert feedback, real-project case studies, and versioned changes. See [`CONTRIBUTING.md`](CONTRIBUTING.md), [`GOVERNANCE.md`](GOVERNANCE.md), and [`ROADMAP.md`](ROADMAP.md).
-
-**Current maturity:** structured proposal; not yet empirically validated. The first major research milestone should be a transparent pilot evaluation across heterogeneous projects, followed by independent expert review.
+**Current maturity:** structured public development draft, ready for carefully documented pilot use; not consensus-approved or empirically validated.

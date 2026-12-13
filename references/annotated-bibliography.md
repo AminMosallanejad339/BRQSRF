@@ -27,9 +27,9 @@ Wilkinson MD, Dumontier M, Aalbersberg IJJ, et al. *The FAIR Guiding Principles 
 **Status and use:** Foundational guiding principles for Findability, Accessibility, Interoperability, and Reusability. FAIR does not imply that every dataset must be openly downloadable.
 
 ### RO-Crate
-Research Object Crate community. *RO-Crate Specification.* https://www.researchobject.org/ro-crate/specification/1.1/introduction.html
+Research Object Crate community. *RO-Crate Specification, version 1.3.* Official specification: https://www.researchobject.org/ro-crate/specification. Version-specific record: https://doi.org/10.5281/zenodo.20720080
 
-**Status and use:** A structured approach for packaging research data and contextual metadata using JSON-LD. Consider it where a portable research object is useful; it does not by itself guarantee reproducibility.
+**Status and use:** Version 1.3 is identified by the official specification site as the current long-term release. Version 1.1 is retained here as a historical reference for projects that used it. RO-Crate is a structured approach for packaging research data and contextual metadata using JSON-LD; it does not by itself guarantee reproducibility.
 
 ## Modality-specific methodological literature
 
@@ -65,6 +65,38 @@ Reporting guideline library: https://www.equator-network.org/reporting-guideline
 Official portal: https://www.encodeproject.org/data-standards/rna-seq/long-rnas/
 
 **Use:** Consult the exact current assay-specific standard. Do not combine thresholds from different ENCODE document revisions or apply them outside their stated scope.
+
+## Additional modality and reporting references (added for v0.1.1)
+
+### STREAMS guidelines
+Kelliher JM, Mirzayi C, Bordenstein SR, et al. *STREAMS guidelines: standards for technical reporting in environmental and host-associated microbiome studies.* Nature Microbiology. 2025;10:3059–3068. Published 1 December 2025. DOI: https://doi.org/10.1038/s41564-025-02186-2
+
+**Status and scope:** Consensus Statement containing 67 reporting items for environmental (terrestrial, aquatic, atmospheric and engineered), synthetic, and non-human host-associated microbiome studies. The authors describe STREAMS as a reflective framework; its items are not strict requirements and not every item applies to every study. It should not be generalized to human host-associated microbiome studies without a separate applicable source.
+
+### Low-biomass microbiome contamination guidance
+Fierer N, Leung PM, Lappan R, et al. *Guidelines for preventing and reporting contamination in low-biomass microbiome studies.* Nature Microbiology. 2025;10:1570–1580. DOI: https://doi.org/10.1038/s41564-025-02035-2
+
+**Status and scope:** Consensus Statement published in 2025. It addresses contamination and cross-contamination in low-biomass microbiome studies. Apply according to sample biomass, study design, and the original guidance; do not convert it into one universal contamination-removal algorithm or threshold.
+
+### Single-cell analysis across modalities
+Heumos L, Schaar AC, Lance C, et al. *Best practices for single-cell analysis across modalities.* Nature Reviews Genetics. 2023;24:550–572. DOI: https://doi.org/10.1038/s41576-023-00586-w
+
+**Status and scope:** Peer-reviewed expert recommendation and methodological review across single-cell modalities. It is not a formal universal standard or a fixed pipeline. Select methods according to assay, tissue, design, and research question.
+
+### Mass-spectrometry-based metabolomics
+Alseekh S, Aharoni A, Brotman Y, et al. *Mass spectrometry-based metabolomics: a guide for annotation, quantification and best reporting practices.* Nature Methods. 2021;18:747–756. DOI: https://doi.org/10.1038/s41592-021-01197-1
+
+**Status and scope:** Methodological perspective and reporting guidance for mass-spectrometry-based metabolomics. Do not automatically generalize it to NMR or other measurement platforms.
+
+### GA4GH Variation Representation Specification (VRS)
+Global Alliance for Genomics and Health (GA4GH). *Variation Representation Specification (VRS), version 2.1.0.* Official release documentation: https://vrs.ga4gh.org/en/2.1/releases/index.html
+
+**Status and scope:** Version 2.1.0 is the stable release identified in the official release documentation checked for this update. Later ballot/pre-release builds must not be cited as stable releases. VRS model classes and features have distinct maturity levels; record the maturity of the specific class implemented. VRS supports computational representation and exchange of variation; it does not replace variant calling, normalization, annotation, clinical interpretation, or experimental validation.
+
+### Multi-omics integration methods
+Baião AR, Cai Z, Poulos RC, Robinson PJ, Reddel RR, Zhong Q, Vinga S, Gonçalves E. *A technical review of multi-omics data integration methods: from classical statistical to deep generative approaches.* Briefings in Bioinformatics. 2025;26(4):bbaf355. Published 2 July 2025. DOI: https://doi.org/10.1093/bib/bbaf355
+
+**Status and scope:** Peer-reviewed methodological review of multi-omics integration, including statistical and deep generative approaches. It is not a universal benchmark or a recommendation to use deep learning in every integration task.
 
 ## Citation practice
 

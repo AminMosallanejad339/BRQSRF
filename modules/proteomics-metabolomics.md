@@ -16,3 +16,13 @@ Address batch drift, missing-not-at-random concerns, multiple testing, compositi
 
 ## Reporting
 Report acquisition settings, standards, database/library versions, feature/protein/metabolite identification criteria, missing-data strategy, normalization, statistical model, and access to raw and processed data.
+
+## Additional evidence and reporting resources (v0.1.1)
+
+For mass-spectrometry-based metabolomics, consult Alseekh et al. (2021), *Mass spectrometry-based metabolomics: a guide for annotation, quantification and best reporting practices* (DOI: https://doi.org/10.1038/s41592-021-01197-1). This methodological perspective addresses annotation, quantification and reporting for MS-based metabolomics; do not automatically generalize it to NMR or other platforms.
+
+Distinguish a detected feature, putative annotation and confidently identified metabolite. Report the evidence supporting identification, acquisition and chromatography conditions, QC samples/internal standards, feature processing, quantification, normalization, missingness and uncertainty.
+
+For proteomics, select the reporting specification and repository requirements according to acquisition and quantification strategy. This module does not designate one universal proteomics standard. Verify the primary specification and current release before recording it as a project requirement.
+
+See REF-015 in the source registry.

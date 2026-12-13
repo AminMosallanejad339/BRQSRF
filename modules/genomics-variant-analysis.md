@@ -16,3 +16,11 @@ Separate variant detection from pathogenicity or functional interpretation. Reco
 
 ## 5. Validation and reporting
 Describe orthogonal confirmation where warranted, benchmark datasets, sensitivity/precision, limitations of assay coverage, and access restrictions. Do not infer a universal QC threshold across platforms or variant classes.
+
+## Additional evidence and interoperability (v0.1.1)
+
+Where interoperable computational representation or exchange of genetic variants is needed, consider the GA4GH Variation Representation Specification (VRS). The stable release identified for this update is **VRS 2.1.0**; later ballot builds are pre-release and should not be described as stable. Official release documentation: https://vrs.ga4gh.org/en/2.1/releases/index.html
+
+Record the VRS version, software implementation/version, model classes used, maturity status of each relevant class, reference sequence identifiers, representation assumptions and known limitations. VRS does not replace variant calling, normalization, annotation, filtering, clinical interpretation or experimental validation.
+
+The selected workflow and validation strategy must remain specific to the assay and variant class. See REF-016 in the source registry.

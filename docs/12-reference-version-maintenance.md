@@ -67,10 +67,7 @@ completed project.
 
 ## 12.5 Example: RO-Crate
 
-The existing BRQSRF bibliography refers to RO-Crate 1.1.
-
-The official RO-Crate specification website identifies version 1.3
-as the current long-term release.
+The BRQSRF canonical source registry and bibliography now identify RO-Crate 1.3 as the current long-term release. Version 1.1 is retained only as a historical reference for projects that used that version.
 
 For new projects, consult the current official specification:
 
